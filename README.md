@@ -17,6 +17,7 @@ They are kept here so that games, and the test game of EasyRPG Player, can link 
 | Pathfinding Plugin (Pathfinder) | not stated (2012) | anti-freak | [pathfinder](pathfinder) | yes |
 | Kaze Line of Sight Plugin (KazeLoS) | 1.01 | Kazesui | [kazelos](kazelos) | no |
 | Particle Effects Plugin V2 (KazeParticles) | 2.01 | Kazesui | [particle_effects_v2](particle_effects_v2) | no |
+| DynDataAccess (documentation only) | 1.2 | Aubrey the Bard, DJC, xshobux | [dyndataaccess](dyndataaccess) | [in its repository](https://github.com/AubreyTheBard/DynDataAccess) |
 
 ## Layout
 
@@ -35,6 +36,8 @@ Notes:
   belongs to the plugin.
 - The readme of `faster_atb_advanced` is `faster_atb_advanced_template.txt`.
 - `pathfinder/readme.txt` is in German and English, encoded in ISO-8859-1.
+- `dyndataaccess` only holds the documentation and the license (MIT) of DynDataAccess. The DLL
+  and the source code are in [its own repository](https://github.com/AubreyTheBard/DynDataAccess).
 
 ## Rights
 
