@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="ParticleEffects" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Release">
+				<Option output="..\ParticleEffects" prefix_auto="1" extension_auto="1" />
+				<Option object_output="..\" />
+				<Option type="3" />
+				<Option compiler="gcc" />
+				<Option parameters="TestPlay ShowTitle Window" />
+				<Option host_application="C:\Documents and Settings\Ole Tommy\Skrivebord\Rnd Drit Spill\aPlugin02\RPG_RT.exe" />
+				<Option createDefFile="1" />
+				<Option createStaticLib="1" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add option="-Wall" />
+					<Add option="-DBUILD_DLL" />
+					<Add directory="..\..\..\..\Patch\dynRPG\sdk\include" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+					<Add library="user32" />
+					<Add library="DynRPG" />
+					<Add directory="..\..\..\..\Patch\dynRPG\sdk\lib" />
+				</Linker>
+			</Target>
+		</Build>
+		<Unit filename="main.cpp" />
+		<Unit filename="main.h" />
+		<Extensions>
+			<code_completion />
+			<debugger />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
